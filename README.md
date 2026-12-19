@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Abdulsalam Yusuf 👋
 
-<!--
-**Khadijat321/Khadijat321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | Software Entrepreneur | Founder of Kingofpeace Digital Limited
 
-Here are some ideas to get you started:
+I'm passionate about building digital solutions that help businesses establish their online presence and grow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Founder of Kingofpeace Digital Limited.
+- Mechanical Engineering student at Lagos State University (LASU).
+- Interested in web development, mobile applications and software engineering.
+- Continuously learning and building practical projects.
+
+### Technologies & Tools
+- HTML
+- CSS
+- JavaScript
+- Flutter & Dart
+- React
+- Node.js
+- Firebase
+- MongoDB
+- REST APIs
+- Git & GitHub
+
+### Featured Work
+
+Explore my portfolio and completed projects:
+
+[My Portfolio](https://khadijat321.github.io/Yusuf-Abdulsalam/)
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/abdulsalam-yusuf-1a1bb33a0/)
+- [GitHub](https://github.com/Khadijat321)
+
+### My Goal
+
+To build useful technology solutions, collaborate with businesses and contribute to innovation through software development and engineering.
